@@ -1,0 +1,11 @@
+0.7
+2020.2
+May 22 2024
+19:03:11
+C:/Users/Prabhanshu Kumar Jha/Desktop/Code/Processor/Processor.sim/sim_1/behav/xsim/glbl.v,1708598507,verilog,,,,glbl,,,,,,,,
+C:/Users/Prabhanshu Kumar Jha/Desktop/Code/Processor/Processor.srcs/sim_1/new/tb_auto_generated.v,1762621598,verilog,,,,tb_auto_generated,,,,,,,,
+C:/Users/Prabhanshu Kumar Jha/Desktop/Code/Processor/Processor.srcs/sim_1/new/tb_processor_8085.v,1762459072,verilog,,,,tb_processor_8085,,,,,,,,
+C:/Users/Prabhanshu Kumar Jha/Desktop/Code/Processor/Processor.srcs/sources_1/new/alu.v,1762461086,verilog,,C:/Users/Prabhanshu Kumar Jha/Desktop/Code/Processor/Processor.srcs/sources_1/new/decoder.v,,alu,,,,,,,,
+C:/Users/Prabhanshu Kumar Jha/Desktop/Code/Processor/Processor.srcs/sources_1/new/decoder.v,1762461064,verilog,,C:/Users/Prabhanshu Kumar Jha/Desktop/Code/Processor/Processor.srcs/sources_1/new/processor_8085.v,,decoder,,,,,,,,
+C:/Users/Prabhanshu Kumar Jha/Desktop/Code/Processor/Processor.srcs/sources_1/new/processor_8085.v,1762461028,verilog,,C:/Users/Prabhanshu Kumar Jha/Desktop/Code/Processor/Processor.srcs/sources_1/new/register_file.v,,processor_8085,,,,,,,,
+C:/Users/Prabhanshu Kumar Jha/Desktop/Code/Processor/Processor.srcs/sources_1/new/register_file.v,1762461099,verilog,,C:/Users/Prabhanshu Kumar Jha/Desktop/Code/Processor/Processor.srcs/sim_1/new/tb_auto_generated.v,,register_file,,,,,,,,

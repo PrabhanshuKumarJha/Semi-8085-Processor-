@@ -1,0 +1,9 @@
+; Comprehensive Arithmetic Test
+MVI A, 25h
+MVI B, 15h
+ADD B        ; A = 25h + 15h = 3Ah
+MVI A, 10h
+SUB B        ; A = 3Ah - 10h = 2Ah
+INR A        ; A = 2Ah + 1 = 2Bh
+DCR A        ; A = 2Bh - 1 = 2Ah
+HLT
